@@ -1,0 +1,13 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Logs & Playwright artifacts
+npm-debug.log*
+.playwright-mcp/
+
+# Local environment
+.env
+.env.local
+.DS_Store
