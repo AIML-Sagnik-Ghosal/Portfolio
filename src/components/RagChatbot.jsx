@@ -26,10 +26,10 @@ import {
 } from '../utils/webLlmClient';
 
 const STARTER_PROMPTS = [
-  'How does Resume Tailor AI score and select resume chunks?',
-  'How does NegaMax compare to NeuralNet in the chess bot?',
-  'What lifelines and endpoints exist in KBC_GAME?',
-  'What modules are in Upskill_Vision and YouTube_Query_Automation?',
+  'What AI technologies did you use in Resume Tailor AI?',
+  'How does NegaMax compare to NeuralNet in your AI vs. ML chess bot?',
+  'How do lifelines and routes work in your KBC Quiz App?',
+  'What did you build in Upskill_Vision and YouTube Query Automation?',
 ];
 
 export default function RagChatbot() {
@@ -260,10 +260,10 @@ export default function RagChatbot() {
           type="button"
           className="rag-fab"
           onClick={() => setIsOpen(true)}
-          aria-label="Open Project GraphRAG Assistant"
+          aria-label="Open Chat with Sagnik"
         >
           <MessageSquare size={18} />
-          <span>Ask Projects AI</span>
+          <span>Chat with Sagnik</span>
           <span className="rag-fab-badge">GraphRAG</span>
         </button>
       )}
@@ -271,7 +271,7 @@ export default function RagChatbot() {
       {isOpen && (
         <section
           className="rag-drawer"
-          aria-label="Project GraphRAG Chatbot"
+          aria-label="Chat with Sagnik (GraphRAG)"
         >
           <header className="rag-header">
             <div className="rag-header-title">
@@ -279,11 +279,11 @@ export default function RagChatbot() {
                 <Bot size={17} />
               </span>
               <div>
-                <h3>Projects GraphRAG Chat</h3>
+                <h3>Chat with Sagnik</h3>
                 <p>
                   {mode === 'webgpu'
-                    ? `Default: WebGPU (${WEBGPU_MODEL_ID.split('-q')[0]})`
-                    : 'Mode: Instant Graph + BM25 Fallback'}
+                    ? `On my behalf · WebGPU (${WEBGPU_MODEL_ID.split('-q')[0]})`
+                    : 'On my behalf · Instant Graph Fallback'}
                 </p>
               </div>
             </div>
@@ -380,10 +380,10 @@ export default function RagChatbot() {
               <div className="rag-empty">
                 <div className="rag-empty-title">
                   <Sparkles size={15} />
-                  <span>Ask anything across my project GraphRAGs</span>
+                  <span>Hey! Ask me directly about my work</span>
                 </div>
                 <p className="rag-empty-sub">
-                  Searches code chunks and 1-hop entity/import/definition graphs across 5 repositories directly in your browser.
+                  I&apos;ll reply on my behalf using code chunks and 1-hop GraphRAG edges across my 5 indexed repositories — right in your browser.
                 </p>
                 <div className="rag-starters">
                   {STARTER_PROMPTS.map((prompt) => (
@@ -482,9 +482,9 @@ export default function RagChatbot() {
               className="rag-input"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about Resume-Tailor-AI, Chess Bot, KBC..."
+              placeholder="Ask me about my projects, code, or stack..."
               disabled={isGenerating}
-              aria-label="Ask a question about Sagnik's projects"
+              aria-label="Ask Sagnik a question about his projects"
             />
             <button
               type="submit"
