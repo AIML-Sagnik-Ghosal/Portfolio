@@ -6,6 +6,7 @@ import Projects from './components/Projects';
 import SkillsAndEducation from './components/SkillsAndEducation';
 import AchievementsAndContact from './components/AchievementsAndContact';
 import Footer from './components/Footer';
+import RagChatbot from './components/RagChatbot';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
@@ -41,6 +42,7 @@ export default function App() {
         <AchievementsAndContact />
       </main>
       <Footer />
+      <RagChatbot />
     </div>
   );
 }

@@ -11,6 +11,7 @@ A static, frontend-only **React + Vite** portfolio website built for **GitHub Pa
 - **Featured Projects:** Filterable showcase (`All`, `AI & GenAI`, `Computer Vision`, `Web & Automation`) covering `Resume Tailor AI`, `Motion Mirror / TPS_App`, `AI vs. ML Chess Bot`, `KBC Quiz App`, and `YouTube Query Automation`, plus an expandable drawer of additional public GitHub repositories.
 - **Technical Skills & Education:** Categorized stack pills and academic milestones (`B.Tech AIML`, `STCET`, `CGPA 8.22`).
 - **Achievements & Direct Links:** ICIIP 2025 paper, GATE DA/CS ranks, CodeChef/LeetCode profiles, and minimal clickable contact cards with one-click copy.
+- **Browser-Only GraphRAG Chatbot:** Floating `Ask Projects AI` assistant serving `public/rag/` (`chunks.json`, `entities.json`, `graph.json`) directly from GitHub Pages with **WebGPU `Qwen2.5-0.5B-Instruct`** as the default engine and automatic/toggleable **Instant Graph + BM25 Fallback**.
 
 ---
 

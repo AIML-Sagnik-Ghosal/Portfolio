@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "KBC_GAME",
+      "chunks": 8,
+      "nodes": 27,
+      "edges": 26
+    },
+    {
+      "id": "NeuralNetVsNegaMax-Webapp",
+      "chunks": 17,
+      "nodes": 45,
+      "edges": 44
+    },
+    {
+      "id": "Resume-Tailor-AI",
+      "chunks": 198,
+      "nodes": 125,
+      "edges": 169
+    },
+    {
+      "id": "Upskill_Vision",
+      "chunks": 28,
+      "nodes": 45,
+      "edges": 50
+    },
+    {
+      "id": "YouTube_Query_Automation",
+      "chunks": 8,
+      "nodes": 7,
+      "edges": 6
+    }
+  ]
+}
